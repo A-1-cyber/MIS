@@ -1,0 +1,79 @@
+.body {
+  font-family: Arial, sans-serif;
+  font-weight: 600;
+}
+.body {
+  font-family: Arial, sans-serif;
+  font-weight: 600;
+  margin: 0;
+}
+#navbar {
+  background-color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 5px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  font-weight: 600;
+}
+.logo img {
+  height: 60px;
+}
+.nav-links ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.nav-links ul li {
+  float: left;
+}
+
+.nav-links ul li a {
+  display: block;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  margin-left: 10px;
+  transition: ease-in-out 0.3s;
+}
+
+.nav-links ul li a:hover {
+  background-color: #1e69c1;
+  color: white;
+}
+#pic2 {
+  margin-top: 20px;
+  width: 1200px;
+  height: 400px;
+}
+#about {
+  margin-left: 50px;
+}
+.story {
+  font-family: "Story Script", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.text {
+  font-family: "Stack Sans Notch", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+#line {
+border: 1px dashed #595959;
+}
+#contact{
+  margin-left: 10px;
+}
+.logo:hover{
+  cursor:pointer;
+}
+#achievement{
+  margin-left: 20px;
+}
